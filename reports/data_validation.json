@@ -1,10 +1,10 @@
 {
-  "checked_at": "2026-12-01T17:59:12+00:00",
-  "n_rows": 355,
+  "checked_at": "2026-12-02T23:16:17+00:00",
+  "n_rows": 357,
   "n_columns": 12,
   "date_from": "2025-11-20",
-  "date_to": "2026-11-30",
-  "usable_labelled_rows": 343,
+  "date_to": "2026-12-02",
+  "usable_labelled_rows": 345,
   "required_columns": [
     "date",
     "pm2_5_mean",
@@ -29,11 +29,11 @@
     },
     "Moderate": {
       "count": 119,
-      "percent": 34.7
+      "percent": 34.5
     },
     "High": {
-      "count": 218,
-      "percent": 63.6
+      "count": 220,
+      "percent": 63.8
     }
   },
   "errors": [],

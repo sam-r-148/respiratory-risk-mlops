@@ -1,29 +1,29 @@
 {
-  "run_at": "2026-12-09T13:27:16+00:00",
-  "n_rows": 351,
-  "n_train": 291,
+  "run_at": "2026-12-10T15:54:11+00:00",
+  "n_rows": 352,
+  "n_train": 292,
   "n_holdout": 60,
-  "train_end": "2026-10-08",
-  "holdout_end": "2026-12-07",
+  "train_end": "2026-10-09",
+  "holdout_end": "2026-12-08",
   "cv_f1_macro": {
-    "random_forest": 0.5316817947861204,
-    "hist_gradient_boosting": 0.5226673865646433
+    "random_forest": 0.5363622994556948,
+    "hist_gradient_boosting": 0.479974526584696
   },
   "selected_model": "random_forest",
   "challenger": {
-    "f1_macro": 0.7017045454545454,
-    "accuracy": 0.7666666666666667
-  },
-  "champion": {
-    "f1_macro": 0.7069358515141648,
+    "f1_macro": 0.6974789915966386,
     "accuracy": 0.75
   },
-  "persistence_baseline_f1": 0.7172888727799928,
+  "champion": {
+    "f1_macro": 0.6919127086007703,
+    "accuracy": 0.7333333333333333
+  },
+  "persistence_baseline_f1": 0.7283176593521421,
   "gate_metric": "f1_macro",
   "min_improvement": 0.0,
-  "eligible_for_promotion": false,
+  "eligible_for_promotion": true,
   "auto_promote": true,
-  "promoted": false,
-  "decision": "RETAINED",
-  "decision_reason": "Candidate macro-F1 0.7017 does not exceed champion macro-F1 0.7069 + margin 0.0; champion retained."
+  "promoted": true,
+  "decision": "PROMOTED",
+  "decision_reason": "Candidate macro-F1 0.6975 is higher than champion macro-F1 0.6919 by more than the required margin 0.0."
 }

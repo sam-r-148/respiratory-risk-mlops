@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-19T06:51:32+00:00",
+  "checked_at": "2026-12-20T06:57:36+00:00",
   "skipped": false,
   "champion": {
     "model": "hist_gradient_boosting",
@@ -7,23 +7,23 @@
     "train_end": "2026-10-16"
   },
   "new_data": {
-    "n_rows": 62,
+    "n_rows": 63,
     "from": "2026-10-17",
-    "to": "2026-12-17",
+    "to": "2026-12-18",
     "target_distribution": {
       "Low": 0,
       "Moderate": 20,
-      "High": 42
+      "High": 43
     }
   },
   "champion_metrics": {
-    "accuracy": 0.7741935483870968,
-    "precision_macro": 0.7459239130434783,
-    "recall_macro": 0.7154761904761905,
-    "f1_macro": 0.726010101010101,
-    "precision_weighted": 0.7666549789621319,
-    "recall_weighted": 0.7741935483870968,
-    "f1_weighted": 0.7667807103290974,
+    "accuracy": 0.7777777777777778,
+    "precision_macro": 0.7480053191489362,
+    "recall_macro": 0.7168604651162791,
+    "f1_macro": 0.7277777777777779,
+    "precision_weighted": 0.7700945626477541,
+    "recall_weighted": 0.7777777777777778,
+    "f1_weighted": 0.7703703703703704,
     "per_class": {
       "Low": {
         "precision": 0.0,
@@ -38,10 +38,10 @@
         "support": 20
       },
       "High": {
-        "precision": 0.8043478260869565,
-        "recall": 0.8809523809523809,
-        "f1": 0.8409090909090909,
-        "support": 42
+        "precision": 0.8085106382978723,
+        "recall": 0.8837209302325582,
+        "f1": 0.8444444444444444,
+        "support": 43
       }
     },
     "confusion_matrix": {
@@ -66,19 +66,19 @@
         [
           0,
           5,
-          37
+          38
         ]
       ]
     }
   },
   "persistence_baseline_metrics": {
-    "accuracy": 0.7580645161290323,
-    "precision_macro": 0.722766217870257,
-    "recall_macro": 0.7166666666666667,
-    "f1_macro": 0.7194570135746606,
-    "precision_weighted": 0.7551229912741344,
-    "recall_weighted": 0.7580645161290323,
-    "f1_weighted": 0.7563859290614509,
+    "accuracy": 0.746031746031746,
+    "precision_macro": 0.7069767441860465,
+    "recall_macro": 0.7069767441860465,
+    "f1_macro": 0.7069767441860465,
+    "precision_weighted": 0.746031746031746,
+    "recall_weighted": 0.746031746031746,
+    "f1_weighted": 0.746031746031746,
     "per_class": {
       "Low": {
         "precision": 0.0,
@@ -87,16 +87,16 @@
         "support": 0
       },
       "Moderate": {
-        "precision": 0.631578947368421,
+        "precision": 0.6,
         "recall": 0.6,
-        "f1": 0.6153846153846154,
+        "f1": 0.6,
         "support": 20
       },
       "High": {
         "precision": 0.813953488372093,
-        "recall": 0.8333333333333334,
-        "f1": 0.8235294117647058,
-        "support": 42
+        "recall": 0.813953488372093,
+        "f1": 0.813953488372093,
+        "support": 43
       }
     },
     "confusion_matrix": {
@@ -120,7 +120,7 @@
         ],
         [
           0,
-          7,
+          8,
           35
         ]
       ]

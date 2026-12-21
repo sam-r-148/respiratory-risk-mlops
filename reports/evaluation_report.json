@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-20T06:57:36+00:00",
+  "checked_at": "2026-12-21T07:45:17+00:00",
   "skipped": false,
   "champion": {
     "model": "hist_gradient_boosting",
@@ -7,23 +7,23 @@
     "train_end": "2026-10-16"
   },
   "new_data": {
-    "n_rows": 63,
+    "n_rows": 64,
     "from": "2026-10-17",
-    "to": "2026-12-18",
+    "to": "2026-12-19",
     "target_distribution": {
       "Low": 0,
       "Moderate": 20,
-      "High": 43
+      "High": 44
     }
   },
   "champion_metrics": {
-    "accuracy": 0.7777777777777778,
-    "precision_macro": 0.7480053191489362,
-    "recall_macro": 0.7168604651162791,
-    "f1_macro": 0.7277777777777779,
-    "precision_weighted": 0.7700945626477541,
-    "recall_weighted": 0.7777777777777778,
-    "f1_weighted": 0.7703703703703704,
+    "accuracy": 0.78125,
+    "precision_macro": 0.75,
+    "recall_macro": 0.7181818181818183,
+    "f1_macro": 0.7294685990338164,
+    "precision_weighted": 0.7734375,
+    "recall_weighted": 0.78125,
+    "f1_weighted": 0.7738526570048309,
     "per_class": {
       "Low": {
         "precision": 0.0,
@@ -38,10 +38,10 @@
         "support": 20
       },
       "High": {
-        "precision": 0.8085106382978723,
-        "recall": 0.8837209302325582,
-        "f1": 0.8444444444444444,
-        "support": 43
+        "precision": 0.8125,
+        "recall": 0.8863636363636364,
+        "f1": 0.8478260869565217,
+        "support": 44
       }
     },
     "confusion_matrix": {
@@ -66,19 +66,19 @@
         [
           0,
           5,
-          38
+          39
         ]
       ]
     }
   },
   "persistence_baseline_metrics": {
-    "accuracy": 0.746031746031746,
-    "precision_macro": 0.7069767441860465,
-    "recall_macro": 0.7069767441860465,
-    "f1_macro": 0.7069767441860465,
-    "precision_weighted": 0.746031746031746,
-    "recall_weighted": 0.746031746031746,
-    "f1_weighted": 0.746031746031746,
+    "accuracy": 0.75,
+    "precision_macro": 0.7090909090909091,
+    "recall_macro": 0.7090909090909091,
+    "f1_macro": 0.7090909090909091,
+    "precision_weighted": 0.75,
+    "recall_weighted": 0.75,
+    "f1_weighted": 0.75,
     "per_class": {
       "Low": {
         "precision": 0.0,
@@ -93,10 +93,10 @@
         "support": 20
       },
       "High": {
-        "precision": 0.813953488372093,
-        "recall": 0.813953488372093,
-        "f1": 0.813953488372093,
-        "support": 43
+        "precision": 0.8181818181818182,
+        "recall": 0.8181818181818182,
+        "f1": 0.8181818181818182,
+        "support": 44
       }
     },
     "confusion_matrix": {
@@ -121,7 +121,7 @@
         [
           0,
           8,
-          35
+          36
         ]
       ]
     }
